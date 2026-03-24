@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer src="./app.js"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <section>
+        <header>
+            <div class="icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </header>
+        <div class="menu">
+            <div class="logo-container">
+                <div class="logo-name">
+                    <span>vacay</span>
+                    home
+                </div>
+            </div>
+            <div class="menu-items">
+                <ul>
+                    <li><a href="" data-text="HOME"><span>HOME</span></a></li>
+                    <li><a href="" data-text="ABOUT"><span>ABOUT</span></a></li>
+                    <li><a href="" data-text="ROOMS"><span>ROOMS</span></a></li>
+                    <li><a href="" data-text="GALLERY"><span>GALLERY</span></a></li>
+                    <li><a href="" data-text="DINNING"><span>DINNING</span></a></li>
+                    <li><a href="" data-text="NEWS"><span>NEWS</span></a></li>
+                    <li><a href="" data-text="CONTACT US"><span>CONTACT US</span></a></li>
+                </ul>
+            </div>
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="book-now-container">
+                <button>BOOK NOW</button>
+            </div>
+        </div>
+
+        <div class="slider-container">
+            <div class="slider-wrapper">
+                <div class="slide active">
+                    <img src="vacay-img.png" alt="Картина 1">
+                    <div class="centered">VacayHome <br> Spa & Resort</div>
+
+
+                </div>
+                <div class="slide">
+                    <img src="vacay-img2.png" alt="Картина 2">
+                    <div class="centered">VacayHome <br> Spa & Resort</div>
+
+                </div>
+                <div class="slide">
+                    <img src="vacay-img3.png" alt="Картина 3">
+                    <div class="centered">VacayHome <br> Spa & Resort</div>
+                </div>
+
+                <button class="arrow left" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="arrow right" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+
+            <div class="dots-container">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+        </div>
+
+        <div class="round">
+            <div class="wifi">
+                <div class="round1"><img src="wifi-icon.png" alt="wifi-icon"></div>
+                <h4><a href="">FREE WIFI</a></h4>
+            </div>
+            <div class="room-key">
+                <div class="round1"><img src="room-key.png" alt="room-key"></div>
+                <h4><a href="">ROOM SERVICE</a></h4>
+            </div>
+            <div class="car-icon">
+                <div class="round1"><img src="car-icon.png" alt="car-icon"></div>
+                <h4><a href="">FREE PARKING</a></h4>
+            </div>
+            <div class="admin-icon">
+                <div class="round1"><img src="admin-icon.png" alt="admin-icon"></div>
+                <h4><a href="">CUSTOMER SUPPORT</a></h4>
+            </div>
+
+        </div>
+        <div class="round-media">
+            <div class="round2">
+                <div class="wifi">
+                    <div class="round1"><img src="wifi-icon.png" alt="wifi-icon"></div>
+                    <h4><a href="">FREE WIFI</a></h4>
+                </div>
+                <div class="car-icon">
+                    <div class="round1"><img src="car-icon.png" alt="car-icon"></div>
+                    <h4><a href="">FREE PARKING</a></h4>
+                </div>
+            </div>
+
+            <div class="round3">
+                <div class="round1"><img src="room-key.png" alt="room-key"></div>
+                <h4><a href="">ROOM SERVICE</a></h4>
+                <div class="admin-icon">
+                    <div class="round1"><img src="admin-icon.png" alt="admin-icon"></div>
+                    <h4><a href="">CUSTOMER SUPPORT</a></h4>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="rooms-img">
+            <div class="delux-room"><img src="delux-room-png.png" alt="delux-room">
+                <div class="latest-work">
+                    <img src="search.png" alt="search-icon">
+                    <div class="hover">
+                        <h5 class="delux">DELUX ROOM</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="super-room"><img src="super-room.png" alt="super-room">
+                <div class="latest-work">
+                    <img src="search.png" alt="search-icon">
+                    <div class="hover">
+                        <h5 class="delux">SUPER ROOM</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="single-room"><img src="single-room.png" alt="single-room">
+                <div class="latest-work">
+                    <img src="search.png" alt="search-icon">
+                    <div class="hover">
+                        <h5 class="delux">SINGLE ROOM</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="double-room"><img src="double-room.png" alt="double-room">
+                <div class="latest-work">
+                    <img src="search.png" alt="search-icon">
+                    <div class="hover">
+                        <h5 class="delux">DOUBLE ROOM</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="rooms-img1">
+            <div class="column1">
+                <div class="delux-room"><img src="delux-room-png.png" alt="delux-room">
+                    <div class="latest-work">
+                        <img src="search.png" alt="search-icon">
+                        <div class="hover">
+                            <h5 class="delux">DELUX ROOM</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-room"><img src="single-room.png" alt="single-room">
+                    <div class="latest-work">
+                        <img src="search.png" alt="search-icon">
+                        <div class="hover">
+                            <h5 class="delux">SINGLE ROOM</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="column2">
+                <div class="super-room"><img src="super-room.png" alt="super-room">
+                    <div class="latest-work">
+                        <img src="search.png" alt="search-icon">
+                        <div class="hover">
+                            <h5 class="delux">SUPER ROOM</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="double-room"><img src="double-room.png" alt="double-room">
+                    <div class="latest-work">
+                        <img src="search.png" alt="search-icon">
+                        <div class="hover">
+                            <h5 class="delux">DOUBLE ROOM</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="img-split">
+            <div class="part dark">
+                <h1>YOUR VACATION AWAITS</h1>
+                <p>Lorem ipsum dolor sit amet, conse ctetuer adipiscing elit.</p>
+                <button>Choose A Package</button>
+            </div>
+            <div class="part normal"></div>
+        </div>
+
+
+        <div class="all-conteiner">
+            <div class="image-with-texts">
+                <div class="spa">
+                    <img src="spa-img.png" alt="spa">
+                    <div class="spa-text">
+                        <h1 class="luxury-spa">LUXURY SPA</h1>
+                        <div class="animated-line"></div>
+                        <p class="lorem">Lorem ipsum dolor sit amet, consec adipiscing elit. Nunc lorem nulla,
+                            ornare eu felis
+                            luctus
+                            non maximus vitae, portt neque. ipsum dolor sit amet, consec adipiscing elit.</p>
+                        <button class="read-more">READ MORE</button>
+                    </div>
+                </div>
+                <div class="spa">
+                    <img src="restorant-img.png" alt="restorant-img">
+                    <div class="spa-text">
+                        <h1 class="luxury-spa">BEATUSISH INGL</h1>
+                        <div class="animated-line"></div>
+                        <p class="lorem">Lorem ipsum dolor sit amet, consec adipiscing elit. Nunc lorem nulla,
+                            ornare eu felis
+                            luctus
+                            non maximus vitae, portt neque. ipsum dolor sit amet, consec adipiscing elit.</p>
+                        <button class="read-more">READ MORE</button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="image-with-texts1">
+                <div class="spa">
+                    <div class="spa-text">
+                        <h1 class="luxury-spa">LUXURY ROOM</h1>
+                        <div class="animated-line"></div>
+                        <p class="lorem">Lorem ipsum dolor sit amet, consec adipiscing elit. Nunc lorem nulla,
+                            ornare eu felis
+                            luctus
+                            non maximus vitae, portt neque. ipsum dolor sit amet, consec adipiscing elit.</p>
+                        <button class="read-more">READ MORE</button>
+                    </div>
+                    <img src="gym-img.png" alt="spa">
+
+                </div>
+                <div class="spa">
+                    <div class="spa-text">
+                        <h1 class="luxury-spa">HEAVEN SEANERY</h1>
+                        <div class="animated-line"></div>
+                        <p class="lorem">Lorem ipsum dolor sit amet, consec adipiscing elit. Nunc lorem nulla,
+                            ornare eu felis
+                            luctus
+                            non maximus vitae, portt neque. ipsum dolor sit amet, consec adipiscing elit.</p>
+                        <button class="read-more">READ MORE</button>
+                    </div>
+                    <img src="soup-img.png" alt="restorant-img">
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="slider-container">
+            <button class="slider-arrow left" onclick="dvigatSlide(-1)">‹</button>
+            <button class="slider-arrow right" onclick="dvigatSlide(1)">›</button>
+
+            <div class="slider-wrapper" id="sliderWrapper">
+                <div class="people">
+                    <div class="people-text">
+                        <p>
+                            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                            been the
+                            industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
+                            of type
+                            and scrambled it to make a type specimen book. It has survived not only
+                        </p>
+                        <div class="red-div">
+                            <div class="walter-div">
+                                <div class="walter-img"><img src="walter.png" alt="walter"></div>
+                                <div class="walter-text">
+                                    <h1>Walter Hucko</h1>
+                                    <h4>Satisfied Customer</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="people">
+                    <div class="people-text">
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                            been the
+                            industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
+                            of type
+                            and scrambled it to make a type specimen book. It has survived not only</p>
+                        <div class="red-div">
+                            <div class="walter-div">
+                                <div class="walter-img"><img src="jules.png" alt="jules"></div>
+                                <div class="walter-text">
+                                    <h1>Jules Boutin</h1>
+                                    <h4>Satisfied Customer</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="people">
+                    <div class="people-text">
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                            been the
+                            industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
+                            of type
+                            and scrambled it to make a type specimen book. It has survived not only</p>
+                        <div class="red-div">
+                            <div class="walter-div">
+                                <div class="walter-img"><img src="attilio.png" alt="attilio"></div>
+                                <div class="walter-text">
+                                    <h1>Attilio Marzi</h1>
+                                    <h4>Satisfied Customer</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-dots">
+            <span class="dot active" onclick="pereytiNaSlide(0)"></span>
+            <span class="dot" onclick="pereytiNaSlide(1)"></span>
+            <span class="dot" onclick="pereytiNaSlide(2)"></span>
+        </div>
+
+        <div class="all-badroom-div">
+            <div class="badroom-div">
+                <img src="badroom.png" alt="badroom" class="badroom-event">
+                <div class="badroom-text">
+                    <h4 class="lorem-font">LOREM IPSUM DOLOR SIT AMET</h4>
+                    <div class="posts">
+                        <p class="post">Post By Admin</p>
+                        <p class="likes">Likes</p>
+                        <img src="heart.svg" alt="heart">
+                        <p class="comment"> Comment</p>
+                        <img src="comment.svg" alt="comment">
+                    </div>
+                    <p class="for-lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc lorem nulla,
+                        ornare eu felis quis, efficitur posuere nulla. Aliquam ac luctus turpis, non faucibus sem. Fusce
+                        ornare turpis neque, eu commodo sapien porta sed. Nam ut ante turpis. Nam arcu odio, scelerisque
+                        a vehicula vitae, auctor sit amet lectus.</p>
+
+                    <p class="for-lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc lorem nulla,
+                        ornare eu felis quis, efficitur posuere nulla. Aliquam ac luctus turpis, non faucibus sem. Fusce
+                        ornare turpis neque, eu commodo sapien porta sed. Nam ut ante turpis. Nam arcu odio, scelerisque
+                        a vehicula vitae, auctor sit amet lectus.</p>
+
+                    <button class="read-more">READ MORE</button>
+
+
+
+                </div>
+
+
+            </div>
+
+            <div class="badroom-div">
+                <img src="event.png" alt="badroom" class="badroom-event">
+                <div class="badroom-text">
+                    <h4 class="lorem-font">LOREM IPSUM DOLOR SIT AMET</h4>
+                    <div class="posts">
+                        <p class="post">Post By Admin</p>
+                        <p class="likes">Likes</p>
+                        <img src="heart.svg" alt="heart">
+                        <p class="comment"> Comment</p>
+                        <img src="comment.svg" alt="comment">
+                    </div>
+                    <p class="for-lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc lorem nulla,
+                        ornare eu felis quis, efficitur posuere nulla. Aliquam ac luctus turpis, non faucibus sem. Fusce
+                        ornare turpis neque, eu commodo sapien porta sed. Nam ut ante turpis. Nam arcu odio, scelerisque
+                        a vehicula vitae, auctor sit amet lectus.</p>
+
+                    <p class="for-lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc lorem nulla,
+                        ornare eu felis quis, efficitur posuere nulla. Aliquam ac luctus turpis, non faucibus sem. Fusce
+                        ornare turpis neque, eu commodo sapien porta sed. Nam ut ante turpis. Nam arcu odio, scelerisque
+                        a vehicula vitae, auctor sit amet lectus.</p>
+
+                    <button class="read-more">READ MORE</button>
+
+
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <div class="div-in-footer">
+                <div class="media-div">
+                    <div class="get-in-touch">
+                        <h3>GET-IN-TOUCH</h3>
+                        <div class="location-div">
+                            <img src="location.png" alt="location">
+                            <p>701 Old York Drive Richmond USA.</p>
+                        </div>
+                        <div class="phone-div">
+                            <img src="phone.png" alt="phone">
+                            <p>+1-202-555-0100</p>
+                        </div>
+                        <div class="mail-div">
+                            <img src="mail.png" alt="mail">
+                            <p>demo@info.com</p>
+                        </div>
+
+                        <div class="app">
+                            <div class="facebook-square">
+                                <i class="fa-brands fa-facebook-f" style="color: #ffffff;"></i>
+                            </div>
+                            <div class="facebook-square">
+                                <i class="fa-brands fa-twitter" style="color: #ffffff;"></i>
+                            </div>
+                            <div class="facebook-square">
+                                <i class="fa-brands fa-instagram" style="color: #fcfcfc;"></i>
+                            </div>
+                            <div class="facebook-square">
+                                <i class="fa-brands fa-google-plus-g" style="color: #ffffff;"></i>
+                            </div>
+                            <div class="facebook-square">
+                                <i class="fa-brands fa-youtube" style="color: #ffffff;"></i>
+                            </div>
+                        </div>
+                        <div class="input"> `
+                            <input type="text" placeholder="EMAIL ID">
+                            <i class="fa-solid fa-paper-plane" style="color: #f04005;"></i>
+                        </div>
+
+                    </div>
+                    <div class="explore">
+                        <h3>EXPLORE</h3>
+                        <p>Home</p>
+                        <p>About</p>
+                        <p>Rooms</p>
+                        <p>Gallery</p>
+                        <p>Dinning</p>
+                        <p>News</p>
+                        <p>Contact</p>
+                    </div>
+                </div>
+                <div class="now-on-instagram">
+                    <h3>NOW IN INSTAGRAM</h3>
+                </div>
+            </div>
+            <div class="footer-end">
+                <p class="footer-end-first-text">© 2017 All right reserved. Designed by
+                <p class="footer-end-second-text">ThemeVault.</p>
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+    </section>
+
+</body>
+
+</html>
